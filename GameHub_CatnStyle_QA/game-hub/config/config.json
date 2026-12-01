@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "allowedPlaceIds": [0],
+  "remoteCommandsEnabled": true,
+  "pollSeconds": 15,
+  "settings": {
+    "maxCollectDistance": 12,
+    "actionCooldown": 0.75,
+    "hatchSeconds": 5
+  },
+  "command": {
+    "id": "",
+    "targetUserId": 0,
+    "action": "NONE",
+    "expiresAt": 0
+  }
+}
